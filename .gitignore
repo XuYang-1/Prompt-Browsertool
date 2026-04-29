@@ -1,0 +1,21 @@
+# 虚拟环境
+venv/
+env/
+
+# PyInstaller 打包生成的文件夹和文件
+build/
+dist/
+*.spec
+*.exe
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+
+# 配置文件或私密信息（如果有放在本地的话）
+.prompt_browsertool_config.json
+*.key
+
+# 操作系统生成的缓存文件
+.DS_Store
+Thumbs.db
